@@ -1,0 +1,10 @@
+javac -cp ".;jfreechart-1.5.4.jar;jcommon-1.0.24.jar" StudentDashboardUI.java
+
+java -cp ".;jfreechart-1.5.4.jar;jcommon-1.0.24.jar" StudentDashboardUI
+
+
+what to implement :
+1. Upgrade the version 
+2. Manually we can add different subjects and marks for each student 
+3. No of pass percentage and fail percentage buttons need to add
+4. In Pie Chart we should have the toppers ,Failures and as well as average Students ,same with the Bar Graph.

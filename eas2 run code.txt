@@ -1,0 +1,2 @@
+javac EmployeeAttendanceSystem.java
+java EmployeeAttendanceSystem

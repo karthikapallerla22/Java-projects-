@@ -1,0 +1,2 @@
+javac OnlineBankingDashboard.java
+java OnlineBankingDashboard
